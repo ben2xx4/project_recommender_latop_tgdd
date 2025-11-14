@@ -1,0 +1,67 @@
+{
+  "hp-15-fc0085au-r5-a6vv8pa": {
+    "slug": "hp-15-fc0085au-r5-a6vv8pa",
+    "url": "https://www.thegioididong.com/laptop/hp-15-fc0085au-r5-a6vv8pa",
+    "model": "Laptop HP 15 fc0085AU - A6VV8PA (R5 7430U, 16GB, 512GB, Full HD, Win11)",
+    "brand": "HP",
+    "image_main": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/44/327098/hp-15-fc0085au-r5-a6vv8pa-170225-110652-878-600x600.jpg",
+    "price_vnd": 14890000,
+    "rating": 4.9,
+    "sold_count": 17700,
+    "ram_gb": 16,
+    "storage_total_gb": 512,
+    "storage_type": "SSD"
+  },
+  "asus-vivobook-go-15-e1504fa-r5-nj776w": {
+    "slug": "asus-vivobook-go-15-e1504fa-r5-nj776w",
+    "url": "https://www.thegioididong.com/laptop/asus-vivobook-go-15-e1504fa-r5-nj776w",
+    "model": "Laptop Asus Vivobook Go 15 E1504FA - NJ776W (R5 7520U, 16GB, 512GB, Full HD, Win11)",
+    "brand": "Asus",
+    "image_main": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/44/311178/asus-vivobook-go-15-e1504fa-r5-nj776w-140225-100949-251-600x600.jpg",
+    "price_vnd": 14190000,
+    "rating": 4.9,
+    "sold_count": 26800,
+    "ram_gb": 16,
+    "storage_total_gb": 512,
+    "storage_type": "SSD"
+  },
+  "macbook-air-13-inch-m4-16gb-256gb": {
+    "slug": "macbook-air-13-inch-m4-16gb-256gb",
+    "url": "https://www.thegioididong.com/laptop/macbook-air-13-inch-m4-16gb-256gb?utm_flashsale=1",
+    "model": "Laptop MacBook Air 13 inch M4 16GB/256GB",
+    "brand": "MacBook",
+    "image_main": "https://cdn.tgdd.vn/Products/Images/44/335362/macbook-air-13-inch-m4-xanh-den-600x600.jpg",
+    "price_vnd": 26490000,
+    "rating": 4.9,
+    "sold_count": 5700,
+    "ram_gb": 16,
+    "storage_total_gb": 256,
+    "storage_type": "SSD"
+  },
+  "lenovo-ideapad-slim-3-15irh10-i5-83k1000hvn": {
+    "slug": "lenovo-ideapad-slim-3-15irh10-i5-83k1000hvn",
+    "url": "https://www.thegioididong.com/laptop/lenovo-ideapad-slim-3-15irh10-i5-83k1000hvn",
+    "model": "Laptop Lenovo IdeaPad Slim 3 15IRH10 - 83K1000HVN (i5 13420H, 16GB, 512GB, WUXGA, Win11)",
+    "brand": "Lenovo",
+    "image_main": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/44/334442/lenovo-ideapad-slim-3-15irh10-i5-83k1000hvn-638775478046964172-600x600.jpg",
+    "price_vnd": 16990000,
+    "rating": 4.9,
+    "sold_count": 5000,
+    "ram_gb": 16,
+    "storage_total_gb": 512,
+    "storage_type": "SSD"
+  },
+  "dell-inspiron-15-3530-i5-n5i5530w1": {
+    "slug": "dell-inspiron-15-3530-i5-n5i5530w1",
+    "url": "https://www.thegioididong.com/laptop/dell-inspiron-15-3530-i5-n5i5530w1",
+    "model": "Laptop Dell Inspiron 15 3530 - N5I5530W1 (i5 1334U, 16GB, 512GB, Full HD 120Hz, OfficeH24+365, Win11)",
+    "brand": "Dell",
+    "image_main": "https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/44/334803/dell-inspiron-15-3530-i5-n5i5530w1-thumb-638762534676491196-600x600.jpg",
+    "price_vnd": 19590000,
+    "rating": 5.0,
+    "sold_count": 3600,
+    "ram_gb": 16,
+    "storage_total_gb": 512,
+    "storage_type": "SSD"
+  }
+}
